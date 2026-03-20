@@ -1,0 +1,123 @@
+.toolbar {
+  background: #1e293b;
+  border-bottom: 1px solid #334155;
+  padding: 0.5rem 1rem;
+}
+
+.tool-section {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+}
+
+.tool-group {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.tool-btn {
+  width: 40px;
+  height: 40px;
+  border: none;
+  background: transparent;
+  border-radius: 0.5rem;
+  font-size: 1.25rem;
+  cursor: pointer;
+  transition: all 0.2s;
+}
+
+.tool-btn:hover {
+  background: #334155;
+}
+
+.tool-btn.active {
+  background: #3b82f6;
+}
+
+.label {
+  font-size: 0.75rem;
+  color: #94a3b8;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+}
+
+.color-palette {
+  display: flex;
+  gap: 0.25rem;
+}
+
+.color-btn {
+  width: 28px;
+  height: 28px;
+  border: 2px solid transparent;
+  border-radius: 0.25rem;
+  cursor: pointer;
+  transition: all 0.2s;
+}
+
+.color-btn:hover {
+  transform: scale(1.1);
+}
+
+.color-btn.active {
+  border-color: #fff;
+  box-shadow: 0 0 0 2px #3b82f6;
+}
+
+.width-selector {
+  display: flex;
+  gap: 0.25rem;
+}
+
+.width-btn {
+  width: 32px;
+  height: 32px;
+  border: 1px solid #334155;
+  background: transparent;
+  border-radius: 0.25rem;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: all 0.2s;
+}
+
+.width-btn:hover {
+  background: #334155;
+}
+
+.width-btn.active {
+  background: #3b82f6;
+  border-color: #3b82f6;
+}
+
+.width-indicator {
+  border-radius: 50%;
+}
+
+.action-btn {
+  padding: 0.5rem 1rem;
+  border: 1px solid #334155;
+  background: transparent;
+  color: #e2e8f0;
+  border-radius: 0.5rem;
+  cursor: pointer;
+  font-size: 0.875rem;
+  transition: all 0.2s;
+}
+
+.action-btn:hover {
+  background: #334155;
+}
+
+.action-btn.danger:hover {
+  background: #ef4444;
+  border-color: #ef4444;
+}
+
+.divider {
+  width: 1px;
+  height: 32px;
+  background: #334155;
+}
